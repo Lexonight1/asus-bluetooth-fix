@@ -1,7 +1,5 @@
 # asus-bluetooth-fix
 
-[\![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-support-yellow?style=flat&logo=buy-me-a-coffee)](https://buymeacoffee.com/Lexonight1)
-
 Fix common Bluetooth issues on ASUS motherboards running Fedora Linux (43+).
 
 ## Install from RPM
@@ -48,6 +46,10 @@ If Bluetooth still doesn't work after running the fix:
 - Check kernel modules: `lsmod | grep bt`
 - Check service logs: `journalctl -u bluetooth -b --no-pager`
 - Reboot — some adapter firmware only loads at boot
+
+---
+
+If this helped you get your Bluetooth working, consider [\![Buy Me A Coffee](https://img.shields.io/badge/buying%20me%20a%20coffee-support-yellow?style=flat&logo=buy-me-a-coffee)](https://buymeacoffee.com/Lexonight1)
 
 ## License
 
